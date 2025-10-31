@@ -1,0 +1,20 @@
+{
+  "name": "simple_cli_chatbot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "chatbot.js",
+  "type":"module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/community": "^0.2.13",
+    "chalk": "^5.6.2",
+    "inquirer": "^12.10.0",
+    "langchain": "^0.2.13",
+    "ollama": "^0.6.2"
+  }
+}
